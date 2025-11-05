@@ -1,11 +1,12 @@
 import "./App.css";
 import MovieCard from "./components/MovieCard";
+import Home from "./pages/Homepage";
 function App() {
   const movieNumber = 1;
 
   return (
     <>
-      <MovieCard movie={{ title: "The Batman", release_date: "2020" }} />
+      <Home />
     </>
   );
 }
